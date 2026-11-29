@@ -1,12 +1,33 @@
-# GitHub Rhythm
+<div align="center">
+
+<img src="docs/icon.png" width="112" alt="GitHub Rhythm" />
+
+<h1>GitHub Rhythm</h1>
 
 **Аккуратный вклад в GitHub без ручной работы.**
 
-Небольшое приложение для Windows 11: создаёт коммиты в ваших репозиториях и отправляет
-их на GitHub, чтобы график активности оставался живым. Работает локально через Git,
-пароль GitHub не запрашивает и не хранит.
+Приложение для Windows 11 на Rust: создаёт коммиты через Git и отправляет их на GitHub.<br>
+Без пароля GitHub, без браузера вместо приложения и без сотен мегабайт памяти.
 
-[![Скачать](https://img.shields.io/github/v/release/D1lim0n/github-rhythm?style=for-the-badge&label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C&color=%231f883d)](https://github.com/D1lim0n/github-rhythm/releases/latest)
+<br>
+
+<a href="https://github.com/D1lim0n/github-rhythm/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-GitHubRhythmSetup.exe-1f883d?style=for-the-badge&logo=windows11&logoColor=white" alt="Скачать" height="40"></a>
+
+<br>
+
+<img src="https://img.shields.io/badge/license-MIT-1f883d?style=flat-square" alt="MIT">
+<img src="https://img.shields.io/badge/Rust-stable-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/UI-egui%20%2B%20glow-57606a?style=flat-square" alt="egui">
+<img src="https://img.shields.io/badge/platform-Windows%2011-0078d4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11">
+<img src="https://img.shields.io/badge/RAM-~100%20MB-1f883d?style=flat-square" alt="Память">
+
+<br>
+
+[До и после](#до-и-после) · [Возможности](#возможности) · [Установка](#установка) · [Как пользоваться](#как-пользоваться)
+
+</div>
+
+---
 
 ## До и после
 
@@ -35,12 +56,14 @@
 
 1. Скачайте `GitHubRhythmSetup.exe` со страницы [Releases](https://github.com/D1lim0n/github-rhythm/releases/latest).
 2. Запустите установщик. Права администратора не нужны — установка идёт в папку пользователя.
-3. На шаге настроек можно сразу указать папку репозитория, диапазон коммитов и включить
-   автозапуск. Пустые поля означают диапазон 5–30.
+3. На шаге настроек можно сразу указать папку репозитория, диапазон коммитов, включить
+   автозапуск и выбрать, создавать ли ярлыки на рабочем столе и в меню «Пуск». Пустые поля
+   означают диапазон 5–30.
 4. При желании поставьте галочку «Проверить наличие GitHub Desktop и установить, если он
    отсутствует» — установщик скачает официальный GitHub Desktop.
 
-После установки появятся ярлыки в меню «Пуск» и на рабочем столе.
+После установки появятся ярлыки в меню «Пуск» и на рабочем столе — каждый можно отключить
+галочкой в установщике.
 
 ## Как пользоваться
 

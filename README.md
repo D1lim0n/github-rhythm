@@ -17,7 +17,7 @@
 
 <img src="https://img.shields.io/badge/license-MIT-1f883d?style=flat-square" alt="MIT">
 <img src="https://img.shields.io/badge/Rust-stable-0d4d24?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/UI-egui%20%2B%20glow-dafbe1?style=flat-square&labelColor=1f883d&logoColor=1f883d" alt="egui">
+<img src="https://img.shields.io/badge/UI-egui%20%2B%20glow-dafbe1?style=flat-square" alt="egui">
 <img src="https://img.shields.io/badge/platform-Windows%2011-0078d4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11">
 <img src="https://img.shields.io/badge/RAM-~70%20MB-1f883d?style=flat-square" alt="Память">
 <br>

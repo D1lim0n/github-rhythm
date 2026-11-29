@@ -15,12 +15,11 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/license-MIT-1f883d?style=flat-square" alt="MIT">
-<img src="https://img.shields.io/badge/Rust-stable-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/UI-egui%20%2B%20glow-57606a?style=flat-square" alt="egui">
-<img src="https://img.shields.io/badge/platform-Windows%2011-0078d4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11">
-<img src="https://img.shields.io/badge/RAM-~100%20MB-1f883d?style=flat-square" alt="Память">
-
+<img src="https://img.shields.io/badge/license-MIT-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1" alt="MIT">
+<img src="https://img.shields.io/badge/Rust-stable-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1&logo=rust&logoColor=1f883d" alt="Rust">
+<img src="https://img.shields.io/badge/UI-egui%20%2B%20glow-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1" alt="egui">
+<img src="https://img.shields.io/badge/platform-Windows%2011-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1&logo=windows11&logoColor=1f883d" alt="Windows 11">
+<img src="https://img.shields.io/badge/RAM-~100%20MB-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1" alt="Память">
 <br>
 
 [До и после](#до-и-после) · [Возможности](#возможности) · [Установка](#установка) · [Как пользоваться](#как-пользоваться)

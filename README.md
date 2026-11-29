@@ -11,7 +11,7 @@
 
 <br>
 
-<a href="https://github.com/D1lim0n/github-rhythm/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-GitHubRhythmSetup.exe-1f883d?style=for-the-badge&logo=windows11&logoColor=white" alt="Скачать" height="40"></a>
+<a href="https://github.com/D1lim0n/github-rhythm/releases/latest"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-GitHub%20Rhythm%202.3-1f883d?style=for-the-badge" alt="Скачать GitHub Rhythm 2.3" height="40"></a>
 
 <br>
 

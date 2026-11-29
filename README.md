@@ -15,11 +15,11 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/license-MIT-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1" alt="MIT">
-<img src="https://img.shields.io/badge/Rust-stable-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1&logo=rust&logoColor=1f883d" alt="Rust">
-<img src="https://img.shields.io/badge/UI-egui%20%2B%20glow-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1" alt="egui">
-<img src="https://img.shields.io/badge/platform-Windows%2011-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1&logo=windows11&logoColor=1f883d" alt="Windows 11">
-<img src="https://img.shields.io/badge/RAM-~100%20MB-1f883d?style=flat-square&labelColor=1f883d&color=dafbe1" alt="Память">
+<img src="https://img.shields.io/badge/license-MIT-1f883d?style=flat-square" alt="MIT">
+<img src="https://img.shields.io/badge/Rust-stable-0d4d24?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/UI-egui%20%2B%20glow-dafbe1?style=flat-square&labelColor=1f883d&logoColor=1f883d" alt="egui">
+<img src="https://img.shields.io/badge/platform-Windows%2011-0078d4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 11">
+<img src="https://img.shields.io/badge/RAM-~70%20MB-1f883d?style=flat-square" alt="Память">
 <br>
 
 [До и после](#до-и-после) · [Возможности](#возможности) · [Установка](#установка) · [Как пользоваться](#как-пользоваться)
@@ -49,7 +49,7 @@
 - **Автоматическая работа раз в день.** Вместе с Windows, не более одного успешного запуска
   за местную календарную дату, затем приложение закрывается.
 - **Аккуратный интерфейс.** Все основные настройки видны без прокрутки, версия всегда внизу.
-- **Лёгкое.** Около 100 МБ оперативной памяти.
+- **Лёгкое.** Около 70 МБ оперативной памяти.
 
 ## Установка
 
